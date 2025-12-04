@@ -10,6 +10,7 @@ const HeroSection = () => {
         flex flex-col md:flex-row
         items-center justify-between
         mx-auto
+        mt-16 md:mt-20
         px-4 sm:px-8 md:px-16 lg:px-20
         py-16 md:py-24
         font-[Poppins]
