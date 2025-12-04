@@ -8,7 +8,7 @@ const AboutApp = () => {
         flex flex-col md:flex-row
         items-center justify-between
         px-8 md:px-20
-        py-16 md:py-24
+        py-16 md:py-16
         font-[Poppins]
         gap-16 md:gap-20
         overflow-hidden
@@ -18,15 +18,14 @@ const AboutApp = () => {
       <div className="relative w-full md:w-1/2 flex justify-center md:justify-start items-center">
         {/* Soft background shape */}
         <div
-          className="absolute rounded-[50%] blur-3xl"
+          className="absolute rounded-full blur-3xl opacity-60"
           style={{
             backgroundColor: "#1FD2B733",
-            width: "686px",
-            height: "658px",
-            top: "0px",
-            left: "-93px",
-            opacity: 1,
-            zIndex: 1,
+            width: "80%",
+            height: "80%",
+            top: "10%",
+            left: "10%",
+            zIndex: 0,
           }}
         ></div>
 
@@ -37,12 +36,13 @@ const AboutApp = () => {
           className="
             relative
             z-10
-            left-61
-            w-[682px]
+            w-full
+            max-w-[400px]
+            md:max-w-[500px]
+            lg:max-w-[600px]
             h-auto
             object-contain
-            opacity-95
-            drop-shadow-lg
+            drop-shadow-xl
           "
         />
       </div>

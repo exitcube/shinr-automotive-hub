@@ -61,12 +61,12 @@ const HowItWorks = () => {
               className="relative bg-[#F5F5F5] rounded-[14px] p-6 text-left shadow-sm hover:shadow-md transition-all duration-300"
             >
               {/* Step Number */}
-              <div className="absolute -top-3 left-4 bg-[#128C7E] text-white font-semibold text-sm px-3 py-1 rounded-md shadow">
+              <div className="absolute -top-3 left-4 bg-[#128C7E] text-white font-semibold text-sm px-3 py-1 rounded-md shadow z-10">
                 {step.id}
               </div>
 
               {/* Icon */}
-              <div className="w-10 h-10 bg-black rounded-md flex items-center justify-center mb-4">
+              <div className="w-12 h-12 bg-black rounded-lg flex items-center justify-center mb-4 shadow-sm">
                 {step.icon}
               </div>
 

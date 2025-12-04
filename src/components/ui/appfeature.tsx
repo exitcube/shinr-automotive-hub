@@ -38,7 +38,7 @@ const AppFeatures = () => {
     <section className="relative py-16 md:py-24 px-6 md:px-20 font-[Poppins] bg-white overflow-hidden max-w-[1440px] mx-auto">
       
       {/* ✅ Curved Background */}
-      <div className="absolute right-0 top-0 h-[552px] w-[1285px] md:w-[90%] bg-[#128C7E] z-0 rounded-tl-[230px] rounded-bl-[230px]"></div>
+      <div className="absolute right-0 top-0 h-full w-[150%] md:w-[70%] lg:w-[90%] bg-[#128C7E] z-0 rounded-bl-[100px] md:rounded-bl-[230px] rounded-tl-[100px] md:rounded-tl-[230px] translate-x-[30%] md:translate-x-[10%] opacity-90 md:opacity-100"></div>
 
       <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
         

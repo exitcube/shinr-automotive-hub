@@ -69,7 +69,7 @@ const Header = () => {
         </Link>
 
         {/* Right side - NavLinks + Contact */}
-        <div className="flex items-center space-x-8">
+        <div className="flex items-center space-x-4 md:space-x-8">
           {/* Desktop Nav */}
           <nav className="hidden md:flex space-x-8">
             {navLinks.map((link) => (
@@ -94,7 +94,7 @@ const Header = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden text-gray-700"
+            className="md:hidden text-gray-700 p-2"
           >
             {menuOpen ? <X size={26} /> : <Menu size={26} />}
           </button>
@@ -103,8 +103,8 @@ const Header = () => {
 
       {/* Mobile Menu */}
       {menuOpen && (
-        <div className="md:hidden bg-[#F5F5F5] border-t">
-          <nav className="flex flex-col items-center py-3 space-y-3">
+        <div className="md:hidden absolute top-full left-0 w-full bg-[#F5F5F5] border-t shadow-lg">
+          <nav className="flex flex-col items-center py-4 space-y-4">
             {navLinks.map((link) => (
               <button
                 key={link.name}

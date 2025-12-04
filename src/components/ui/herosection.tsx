@@ -93,12 +93,11 @@ const HeroSection = () => {
             z-0
             opacity-40
             hidden sm:block
+            w-[300px] md:w-[400px] lg:w-[500px]
           "
           style={{
-            width: "500px",
-            height: "500px",
-            top: "60px",
-            right: "-130px",
+            top: "10%",
+            right: "-10%",
             transform: "rotate(90deg)",
           }}
         />
@@ -108,11 +107,11 @@ const HeroSection = () => {
           src={heroImage}
           alt="Car Wash Service"
           className="
-            w-[85%] sm:w-[450px] md:w-[520px] lg:w-[560px]
+            w-full max-w-[400px] md:max-w-[480px] lg:max-w-[560px]
             h-auto
             object-cover
-            rounded-tl-[150px] sm:rounded-tl-[180px] md:rounded-tl-[200px]
-            rounded-br-[150px] sm:rounded-br-[180px] md:rounded-br-[200px]
+            rounded-tl-[80px] sm:rounded-tl-[120px] md:rounded-tl-[150px]
+            rounded-br-[80px] sm:rounded-br-[120px] md:rounded-br-[150px]
             shadow-xl
             relative
             z-10

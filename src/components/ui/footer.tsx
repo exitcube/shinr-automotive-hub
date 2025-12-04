@@ -13,19 +13,19 @@ const Footer = () => {
         <div>
           {/* Logo */}
           <Link to="/" className="flex items-center">
-          <img
-            src={logo}
-            alt="Shinr Logo"
-            className="w-full h-20 object-contain"
-          />
-        </Link>
+            <img
+              src={logo}
+              alt="Shinr Logo"
+              className="w-auto h-16 md:h-20 object-contain mb-4"
+            />
+          </Link>
 
           {/* App Download */}
           <p className="text-[16px] font-normal leading-[100%] mb-3">
             Download app on:
           </p>
           {/* Store Buttons */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 ">
+        <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 mb-6">
           <a
             href="#"
             className="transition-transform duration-300 hover:scale-105 "
@@ -33,7 +33,7 @@ const Footer = () => {
             <img
               src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
               alt="Get it on Google Play"
-              className="h-12 md:h-14 "
+              className="h-10 md:h-12"
             />
           </a>
 
@@ -44,7 +44,7 @@ const Footer = () => {
             <img
               src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
               alt="Download on the App Store"
-              className="h-12 md:h-14"
+              className="h-10 md:h-12"
             />
           </a>
         </div>
