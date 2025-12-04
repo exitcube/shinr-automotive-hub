@@ -1,6 +1,6 @@
 import { LayoutDashboard, Calendar, Tag } from "lucide-react";
 import heroImage from "../assets/contact.png";
-import logo from "../assets/logo/shinr_white.svg";
+import logo from "../assets/logo/shinr_white.png";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
@@ -30,9 +30,9 @@ const Contact = () => {
         </div>
 
         {/* Header Logo */}
-        <div className="absolute top-0 left-0 z-20 p-6 md:p-10">
+        <div className="absolute top-0 left-0 z-20 p-6 md:p-8">
            <a href="/">
-            <img src={logo} alt="Shinr Logo" className="h-full md:h-16 w-auto" />
+            <img src={logo} alt="Shinr Logo" className="w-30 h-14 md:h-16" />
            </a>
         </div>
 

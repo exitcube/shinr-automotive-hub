@@ -1,6 +1,6 @@
 import { Facebook, Instagram, Twitter } from "lucide-react";
 import { Link } from "react-router-dom";
-import logo from "../../assets/logo/shinr_white.svg";
+import logo from "../../assets/logo/shinr_white.png";
 
 const Footer = () => {
   return (
@@ -16,7 +16,7 @@ const Footer = () => {
             <img
               src={logo}
               alt="Shinr Logo"
-              className="w-auto h-16 md:h-20 object-contain mb-4"
+              className="w-28 h-16 md:h-20 object-contain mb-4"
             />
           </Link>
 
