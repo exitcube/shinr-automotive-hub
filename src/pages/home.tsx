@@ -7,7 +7,7 @@ import ReadyToGetStarted from "@/components/ui/readytogetstarted";
 const Home = () => {
   return (
     <>
-     <div className="w-full bg-white space-y-12">
+     <div className="w-full bg-white">
       <HeroSection />
       <AboutApp />
       <AppFeatures />

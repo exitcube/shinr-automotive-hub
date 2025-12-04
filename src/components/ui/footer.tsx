@@ -1,6 +1,6 @@
 import { Facebook, Instagram, Twitter } from "lucide-react";
 import { Link } from "react-router-dom";
-import logo from "../../assets/logo.jpg";
+import logo from "../../assets/logo/shinr_white.svg";
 
 const Footer = () => {
   return (
@@ -12,23 +12,13 @@ const Footer = () => {
         {/* Column 1: Logo + App Download + Socials */}
         <div>
           {/* Logo */}
-          <div className="flex items-center space-x-2 mb-4">
-            <img
-              src={logo}
-              alt="Shinr Logo"
-              className="w-[42px] h-[42px] object-contain"
-            />
-            <h2
-              className="text-[32px] leading-[100%] font-bold text-white"
-              style={{
-                width: "123.83px",
-                height: "42.81px",
-                transform: "rotate(0deg)",
-              }}
-            >
-              Shinr
-            </h2>
-          </div>
+          <Link to="/" className="flex items-center">
+          <img
+            src={logo}
+            alt="Shinr Logo"
+            className="w-full h-20 object-contain"
+          />
+        </Link>
 
           {/* App Download */}
           <p className="text-[16px] font-normal leading-[100%] mb-3">

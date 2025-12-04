@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
-import logo from "../../assets/logo.jpg";
+import logo from "../../assets/logo/sr_black.png";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navLinks = [
-    { name: "About", path: "/about" },
-    { name: "Features", path: "/features" },
-    { name: "Why Shinr", path: "/why-shinr" },
-    { name: "Partner", path: "/partner" },
+    { name: "About", path: "/page_not_found" },
+    { name: "Features", path: "/page_not_found" },
+    { name: "Why Shinr", path: "/page_not_found" },
+    { name: "Partner", path: "/page_not_found" },
   ];
 
   return (
@@ -30,9 +30,8 @@ const Header = () => {
           <img
             src={logo}
             alt="Shinr Logo"
-            className="w-8 h-8 object-contain"
+            className="w-24 h-10 object-contain"
           />
-          <span className="text-2xl font-bold text-black">Shinr.</span>
         </Link>
 
         {/* Right side - NavLinks + Contact */}

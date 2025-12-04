@@ -4,18 +4,15 @@ const AboutApp = () => {
   return (
     <section
       className="
-        relative
         bg-white
         flex flex-col md:flex-row
         items-center justify-between
-        mx-auto
         px-8 md:px-20
         py-16 md:py-24
         font-[Poppins]
-        max-w-[1440px]
         gap-16 md:gap-20
         overflow-hidden
-      "
+"
     >
       {/* Left Side with Background + Image */}
       <div className="relative w-full md:w-1/2 flex justify-center md:justify-start items-center">
@@ -42,15 +39,11 @@ const AboutApp = () => {
             z-10
             left-61
             w-[682px]
-            h-[844px]
+            h-auto
             object-contain
             opacity-95
             drop-shadow-lg
           "
-          style={{
-            top: "0px",
-            left: "61px",
-          }}
         />
       </div>
 
