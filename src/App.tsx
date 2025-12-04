@@ -8,9 +8,7 @@ const App = () => {
     <Layout>
       <Routes>
         <Route path="/" element={<Home />} />
-      </Routes>
-      <Routes>
-        <Route path="/page_not_found" element={<PageNotFound />} />
+        <Route path="*" element={<PageNotFound />} />
       </Routes>
     </Layout>
   );
