@@ -1,22 +1,56 @@
 import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Menu, X } from "lucide-react";
+import { animate } from "framer-motion";
 import logo from "../../assets/logo/sr_black.png";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
 
   const navLinks = [
-    { name: "About", path: "/page_not_found" },
-    { name: "Features", path: "/page_not_found" },
-    { name: "Why Shinr", path: "/page_not_found" },
-    { name: "Partner", path: "/page_not_found" },
+    { name: "About", id: "about" },
+    { name: "Features", id: "features" },
+    { name: "Why Shinr", id: "why-shinr" },
+    { name: "Partner", id: "partner" },
   ];
+
+  const smoothScrollTo = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      const yOffset = -80; // Offset for sticky header
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.scrollY + yOffset;
+
+      animate(window.scrollY, offsetPosition, {
+        type: "spring",
+        stiffness: 100,
+        damping: 20,
+        mass: 1,
+        onUpdate: (value) => {
+          window.scrollTo(0, value);
+        },
+      });
+    }
+  };
+
+  const handleScroll = (id: string) => {
+    if (location.pathname !== "/") {
+      navigate("/");
+      setTimeout(() => {
+        smoothScrollTo(id);
+      }, 100);
+    } else {
+      smoothScrollTo(id);
+    }
+    setMenuOpen(false);
+  };
 
   return (
     <header
       className="
-        sticky top-0 z-50
+        fixed top-0 z-50
         w-full
         bg-[#F5F5F5]
         shadow-sm
@@ -39,17 +73,13 @@ const Header = () => {
           {/* Desktop Nav */}
           <nav className="hidden md:flex space-x-8">
             {navLinks.map((link) => (
-              <NavLink
+              <button
                 key={link.name}
-                to={link.path}
-                className={({ isActive }) =>
-                  `text-gray-600 hover:text-green-600 font-medium transition ${
-                    isActive ? "text-green-600" : ""
-                  }`
-                }
+                onClick={() => handleScroll(link.id)}
+                className="text-gray-600 hover:text-green-600 font-medium transition cursor-pointer bg-transparent border-none"
               >
                 {link.name}
-              </NavLink>
+              </button>
             ))}
           </nav>
 
@@ -75,20 +105,22 @@ const Header = () => {
       {menuOpen && (
         <div className="md:hidden bg-[#F5F5F5] border-t">
           <nav className="flex flex-col items-center py-3 space-y-3">
-            {[...navLinks, { name: "Contact", path: "/contact" }].map((link) => (
-              <Link
+            {navLinks.map((link) => (
+              <button
                 key={link.name}
-                to={link.path}
-                onClick={() => setMenuOpen(false)}
-                className={`${
-                  link.name === "Contact"
-                    ? "bg-green-600 text-white px-4 py-2 rounded-full font-medium hover:bg-green-700 transition"
-                    : "text-gray-600 hover:text-green-600 font-medium transition"
-                }`}
+                onClick={() => handleScroll(link.id)}
+                className="text-gray-600 hover:text-green-600 font-medium transition cursor-pointer bg-transparent border-none"
               >
                 {link.name}
-              </Link>
+              </button>
             ))}
+             <Link
+                to="/contact"
+                onClick={() => setMenuOpen(false)}
+                className="bg-green-600 text-white px-4 py-2 rounded-full font-medium hover:bg-green-700 transition"
+              >
+                Contact
+              </Link>
           </nav>
         </div>
       )}
