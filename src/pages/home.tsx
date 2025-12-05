@@ -4,6 +4,7 @@ import AboutApp from "@/components/ui/aboutapp";
 import AppFeatures from "@/components/ui/appfeature";
 import HowItWorks from "@/components/ui/howitworks";
 import ReadyToGetStarted from "@/components/ui/readytogetstarted";
+import BusinessGrowth from "@/components/ui/businessgrowth";
 
 const Home = () => {
   const sectionVariants = {
@@ -58,6 +59,16 @@ const Home = () => {
         variants={sectionVariants}
       >
         <ReadyToGetStarted />
+      </motion.div>
+
+      <motion.div 
+        id="business-growth"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-100px" }}
+        variants={sectionVariants}
+      >
+        <BusinessGrowth />
       </motion.div>
      </div>
     </>
