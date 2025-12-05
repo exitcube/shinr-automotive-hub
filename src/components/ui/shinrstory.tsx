@@ -22,10 +22,10 @@ const ShinrStory = () => {
         <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16 relative">
           
            {/* Decorative Icons - Mobile */}
-           <div className="lg:hidden absolute -left-4 top-12 w-16 opacity-90">
+           <div className="lg:hidden absolute -left-4 top-48 w-12 opacity-90">
             <img src={trophyIcon} alt="Achievement" className="w-full h-auto object-contain" />
           </div>
-          <div className="lg:hidden absolute -right-2 -top-4 w-16 opacity-90">
+          <div className="lg:hidden absolute -right-2 -top-12 w-12 opacity-90">
             <img src={celebratingIcon} alt="Community" className="w-full h-auto object-contain" />
           </div>
 

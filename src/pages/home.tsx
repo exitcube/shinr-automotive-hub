@@ -6,6 +6,7 @@ import HowItWorks from "@/components/ui/howitworks";
 import ReadyToGetStarted from "@/components/ui/readytogetstarted";
 import BusinessGrowth from "@/components/ui/businessgrowth";
 import ShinrStory from "@/components/ui/shinrstory";
+import Community from "@/components/ui/community";
 
 const Home = () => {
   const sectionVariants = {
@@ -80,6 +81,16 @@ const Home = () => {
         variants={sectionVariants}
       >
         <ShinrStory />
+      </motion.div>
+
+      <motion.div 
+        id="community"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-100px" }}
+        variants={sectionVariants}
+      >
+        <Community />
       </motion.div>
      </div>
     </>
