@@ -5,6 +5,7 @@ import AppFeatures from "@/components/ui/appfeature";
 import HowItWorks from "@/components/ui/howitworks";
 import ReadyToGetStarted from "@/components/ui/readytogetstarted";
 import BusinessGrowth from "@/components/ui/businessgrowth";
+import ShinrStory from "@/components/ui/shinrstory";
 
 const Home = () => {
   const sectionVariants = {
@@ -69,6 +70,16 @@ const Home = () => {
         variants={sectionVariants}
       >
         <BusinessGrowth />
+      </motion.div>
+      
+      <motion.div 
+        id="shinr-story"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-100px" }}
+        variants={sectionVariants}
+      >
+        <ShinrStory />
       </motion.div>
      </div>
     </>
