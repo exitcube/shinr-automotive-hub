@@ -47,7 +47,9 @@ const cardVariants = {
 
 const HowItWorks = () => {
   return (
-    <section className="relative py-16 md:py-24 px-6 md:px-20 font-[Poppins] bg-white overflow-hidden max-w-[1440px] mx-auto">
+    <section 
+    id="how-it-works"
+    className="relative py-16 md:py-24 px-6 md:px-20 font-[Poppins] bg-white overflow-hidden max-w-[1440px] mx-auto">
       <div className="max-w-[1280px] mx-auto px-6 md:px-12 lg:px-20 text-center">
         {/* Header */}
         <div className="mb-12">

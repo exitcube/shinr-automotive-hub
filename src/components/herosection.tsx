@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 const HeroSection = () => {
   return (
     <section
+      id="hero"
       className="
         relative bg-white
         flex flex-col md:flex-row
@@ -37,11 +38,10 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 1 }}
         >
-          Why{" "}
-          <span className="text-[#128C7E] font-semibold">Wait</span> in Line?
+          Why <span className="text-[#128C7E] font-semibold">Wait</span> in
+          Line?
           <br />
-          Shine in{" "}
-          <span className="text-[#128C7E] font-semibold">No Time</span>
+          Shine in <span className="text-[#128C7E] font-semibold">No Time</span>
         </motion.h1>
 
         <motion.p
@@ -72,7 +72,6 @@ const HeroSection = () => {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6, duration: 1 }}
         >
-       
           <Link
             to="/book"
             className="
@@ -87,30 +86,42 @@ const HeroSection = () => {
               flex items-center gap-2
               shadow-md
             "
-           
           >
             Book Now
             <span className="text-white text-lg">➜</span>
           </Link>
-          
-          <Link
-            to="/how-it-works"
+
+          <button
+            onClick={() => {
+              const section = document.getElementById("how-it-works");
+              if (!section) return;
+
+              const yOffset = -80; // adjust if you have fixed navbar
+              const y =
+                section.getBoundingClientRect().top +
+                window.pageYOffset +
+                yOffset;
+
+              window.scrollTo({
+                top: y,
+                behavior: "smooth",
+              });
+            }}
             className="
-               border border-[#128C7E]
-              text-[#128C7E]
-              px-6 sm:px-8 py-3
-              rounded-full
-              text-sm sm:text-base
-              font-medium
-              hover:bg-[#128C7E] hover:text-white
-              transition-all duration-200
-              flex items-center justify-center
-              shadow-md
-            "
-           
+    border border-[#128C7E]
+    text-[#128C7E]
+    px-6 sm:px-8 py-3
+    rounded-full
+    text-sm sm:text-base
+    font-medium
+    hover:bg-[#128C7E] hover:text-white
+    transition-all duration-200
+    flex items-center justify-center
+    shadow-md
+  "
           >
             How it Works
-          </Link>
+          </button>
         </motion.div>
       </motion.div>
 

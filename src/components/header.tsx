@@ -12,7 +12,7 @@ const Header = () => {
   const navLinks = [
     { name: "About", id: "about" },
     { name: "Features", id: "features" },
-    { name: "Why Shinr", id: "why-shinr" },
+    { name: "Why Shinr", id: "hero" },
     { name: "Partner", id: "partner" },
   ];
 
@@ -117,7 +117,7 @@ const Header = () => {
              <Link
                 to="/contact"
                 onClick={() => setMenuOpen(false)}
-                className="bg-green-600 text-white px-4 py-2 rounded-full font-medium hover:bg-green-700 transition"
+                className="bg-[#128C7E] text-white px-4 py-2 rounded-full font-medium hover:bg-green-700 transition"
               >
                 Contact
               </Link>
