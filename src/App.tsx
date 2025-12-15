@@ -1,5 +1,5 @@
 import { Routes, Route } from "react-router-dom";
-import Layout from "./components/ui/layout";
+import Layout from "./components/layout";
 import Home from "./pages/home";
 import Contact from "./pages/Contact";
 import PageNotFound from "./pages/NotFound";

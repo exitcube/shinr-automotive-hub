@@ -1,6 +1,6 @@
 import { Facebook, Instagram, Twitter } from "lucide-react";
 import { Link } from "react-router-dom";
-import logo from "../../assets/logo/shinr_white.png";
+import logo from "../assets/logo/shinr_white.png";
 
 const Footer = () => {
   return (
@@ -54,13 +54,13 @@ const Footer = () => {
             Follow us on
           </p>
           <div className="flex space-x-4">
-            <a href="#" className="hover:text-[#00A878] transition-colors" aria-label="Facebook">
+            <a href="#" className="hover:text-[#128C7E]  transition-colors" aria-label="Facebook">
               <Facebook />
             </a>
-            <a href="#" className="hover:text-[#00A878] transition-colors" aria-label="Twitter">
+            <a href="#" className="hover:text-[#128C7E]  transition-colors" aria-label="Twitter">
               <Twitter />
             </a>
-            <a href="#" className="hover:text-[#00A878] transition-colors" aria-label="Instagram">
+            <a href="https://www.instagram.com/shinr.app?igsh=cHVmMGd0Z2UzZmRs" className="hover:text-[#128C7E]  transition-colors" aria-label="Instagram">
               <Instagram />
             </a>
           </div>
@@ -82,7 +82,7 @@ const Footer = () => {
               <li key={link.name}>
                 <Link
                   to={link.path}
-                  className="text-[16px] font-normal leading-[100%] hover:text-[#00A878] transition-colors"
+                  className="text-[16px] font-normal leading-[100%] hover:text-[#128C7E] transition-colors"
                 >
                   {link.name}
                 </Link>
@@ -106,7 +106,7 @@ const Footer = () => {
               <li key={link.name}>
                 <Link
                   to={link.path}
-                  className="text-[16px] font-normal leading-[100%] hover:text-[#00A878] transition-colors"
+                  className="text-[16px] font-normal leading-[100%] hover:text-[#128C7E] transition-colors"
                 >
                   {link.name}
                 </Link>
@@ -123,17 +123,17 @@ const Footer = () => {
           <ul className="space-y-2">
             <li className="text-[16px] font-normal leading-[100%]">
               Address:{" "}
-              <span className="hover:text-[#00A878] transition-colors">
+              <span className="hover:text-[#128C7E] transition-colors">
                 Kochi, Kerala, India
               </span>
             </li>
             <li className="text-[16px] font-normal leading-[100%]">
               Phone / WhatsApp:{" "}
               <a
-                href="tel:+919876543210"
-                className="hover:text-[#00A878] transition-colors"
+                href="tel:+918921850462"
+                className="hover:text-[#128C7E] transition-colors"
               >
-                +91 98765 43210
+                +91 8921850462
               </a>
             </li>
           </ul>

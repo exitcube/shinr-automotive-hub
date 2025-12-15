@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
-import HeroSection from "@/components/ui/herosection";
-import AboutApp from "@/components/ui/aboutapp";
-import AppFeatures from "@/components/ui/appfeature";
-import HowItWorks from "@/components/ui/howitworks";
-import ReadyToGetStarted from "@/components/ui/readytogetstarted";
-import BusinessGrowth from "@/components/ui/businessgrowth";
-import ShinrStory from "@/components/ui/shinrstory";
-import Community from "@/components/ui/community";
+import HeroSection from "@/components/herosection";
+import AboutApp from "@/components/aboutapp";
+import AppFeatures from "@/components/appfeature";
+import HowItWorks from "@/components/howitworks";
+import ReadyToGetStarted from "@/components/readytogetstarted";
+import BusinessGrowth from "@/components/businessgrowth";
+import ShinrStory from "@/components/shinrstory";
+import Community from "@/components/community";
 
 const Home = () => {
   const sectionVariants = {
