@@ -54,7 +54,7 @@ const Community = () => {
               transition={{ duration: 0.5 }}
               className="w-full max-w-md self-start"
             >
-              <Card className="border-none shadow-lg bg-white backdrop-blur-sm border-l-4 border-[#00A878]">
+              <Card className="border-none shadow-lg bg-white backdrop-blur-sm border-l-4 border-[#128C7E]">
                 <CardContent className="p-6 flex gap-4 items-start">
                   <div className="relative">
                      <Avatar className="h-14 w-14 border-2 border-white shadow-sm">
@@ -67,7 +67,7 @@ const Community = () => {
                         <div>
                             <h4 className="font-bold text-gray-900">{testimonials[0].name}, <span className="text-gray-600 font-normal">{testimonials[0].role}</span></h4>
                         </div>
-                         <Quote className="h-5 w-5 text-gray-300 fill-current" />
+                         <Quote className="h-5 w-5  text-teal-600 fill-current" />
                     </div>
                     <p className="mt-2 text-gray-600 text-sm leading-relaxed">
                       {testimonials[0].content}
@@ -85,7 +85,7 @@ const Community = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="w-full max-w-md self-center lg:ml-auto lg:mr-0 lg:translate-x-12"
             >
-              <Card className="border-none shadow-lg bg-white backdrop-blur-sm relative overflow-visible border-l-4 border-[#00A878]"> 
+              <Card className="border-none shadow-lg bg-white backdrop-blur-sm relative overflow-visible border-l-4 border-[#128C7E]"> 
                 {/* The image shows Vikram's card might be highlighted or just positioned differently. 
                     I'll give it a slight blue tint to match the vibe if needed, or keep white. 
                     The second image shows a blue background circle for the avatar. 
@@ -121,7 +121,7 @@ const Community = () => {
               transition={{ duration: 0.5, delay: 0.4 }}
               className="w-full max-w-md self-start"
             >
-              <Card className="border-none shadow-lg bg-white backdrop-blur-sm border-l-4 border-[#00A878]">
+              <Card className="border-none shadow-lg bg-white backdrop-blur-sm border-l-4 border-[#128C7E]">
                 <CardContent className="p-6 flex gap-4 items-start">
                    <div className="relative">
                      <Avatar className="h-14 w-14 border-2 border-white shadow-sm">
@@ -134,7 +134,7 @@ const Community = () => {
                          <div>
                             <h4 className="font-bold text-gray-900">{testimonials[2].name}, <span className="text-gray-600 font-normal">{testimonials[2].role}</span></h4>
                         </div>
-                        <Quote className="h-5 w-5 text-gray-300 fill-current" />
+                        <Quote className="h-5 w-5  text-teal-600 fill-current" />
                     </div>
                     <p className="mt-2 text-gray-600 text-sm leading-relaxed">
                       {testimonials[2].content}
@@ -156,13 +156,13 @@ const Community = () => {
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
                 Hear from Our <br />
-                <span className="text-[#00A878]">Community</span>
+                <span className="text-[#128C7E]">Community</span>
               </h2>
               <p className="mt-6 text-gray-600 text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
                 Hear directly from our community of happy car owners and thriving vendors who are experiencing the Shinr difference every day
               </p>
               <div className="mt-8">
-                <Button size="lg" className="bg-[#00A878] hover:bg-[#008e65] text-white rounded-full px-8 py-6 text-base font-semibold shadow-lg shadow-teal-200/50">
+                <Button size="lg" className="bg-[#128C7E] hover:bg-black text-white rounded-full px-8 py-6 text-base font-semibold shadow-lg shadow-teal-200/50">
                   View More
                 </Button>
               </div>

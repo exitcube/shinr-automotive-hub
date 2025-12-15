@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { animate } from "framer-motion";
-import logo from "../../assets/logo/sr_black.png";
+import logo from "../assets/logo/sr_black.png";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -86,7 +86,7 @@ const Header = () => {
           {/* Contact Button */}
           <Link
             to="/contact"
-            className="hidden md:inline-block bg-[#128C7E] text-white px-5 py-2 rounded-full font-medium hover:bg-green-700 transition"
+            className="hidden md:inline-block bg-[#128C7E] text-white px-5 py-2 rounded-full font-medium hover:bg-black transition"
           >
             Contact
           </Link>
