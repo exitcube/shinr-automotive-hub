@@ -1,6 +1,6 @@
 import { Facebook, Instagram, Twitter } from "lucide-react";
 import { Link } from "react-router-dom";
-import logo from "../../assets/logo.jpg";
+import logo from "../assets/logo/shinr_white.png";
 
 const Footer = () => {
   return (
@@ -12,30 +12,20 @@ const Footer = () => {
         {/* Column 1: Logo + App Download + Socials */}
         <div>
           {/* Logo */}
-          <div className="flex items-center space-x-2 mb-4">
+          <Link to="/" className="flex items-center">
             <img
               src={logo}
               alt="Shinr Logo"
-              className="w-[42px] h-[42px] object-contain"
+              className="w-28 h-16 md:h-20 object-contain mb-4"
             />
-            <h2
-              className="text-[32px] leading-[100%] font-bold text-white"
-              style={{
-                width: "123.83px",
-                height: "42.81px",
-                transform: "rotate(0deg)",
-              }}
-            >
-              Shinr
-            </h2>
-          </div>
+          </Link>
 
           {/* App Download */}
           <p className="text-[16px] font-normal leading-[100%] mb-3">
             Download app on:
           </p>
           {/* Store Buttons */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 ">
+        <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 mb-6">
           <a
             href="#"
             className="transition-transform duration-300 hover:scale-105 "
@@ -43,7 +33,7 @@ const Footer = () => {
             <img
               src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
               alt="Get it on Google Play"
-              className="h-12 md:h-14 "
+              className="h-10 md:h-12"
             />
           </a>
 
@@ -54,7 +44,7 @@ const Footer = () => {
             <img
               src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
               alt="Download on the App Store"
-              className="h-12 md:h-14"
+              className="h-10 md:h-12"
             />
           </a>
         </div>
@@ -64,13 +54,13 @@ const Footer = () => {
             Follow us on
           </p>
           <div className="flex space-x-4">
-            <a href="#" className="hover:text-[#00A878] transition-colors" aria-label="Facebook">
+            <a href="#" className="hover:text-[#128C7E]  transition-colors" aria-label="Facebook">
               <Facebook />
             </a>
-            <a href="#" className="hover:text-[#00A878] transition-colors" aria-label="Twitter">
+            <a href="#" className="hover:text-[#128C7E]  transition-colors" aria-label="Twitter">
               <Twitter />
             </a>
-            <a href="#" className="hover:text-[#00A878] transition-colors" aria-label="Instagram">
+            <a href="https://www.instagram.com/shinr.app?igsh=cHVmMGd0Z2UzZmRs" className="hover:text-[#128C7E]  transition-colors" aria-label="Instagram">
               <Instagram />
             </a>
           </div>
@@ -92,7 +82,7 @@ const Footer = () => {
               <li key={link.name}>
                 <Link
                   to={link.path}
-                  className="text-[16px] font-normal leading-[100%] hover:text-[#00A878] transition-colors"
+                  className="text-[16px] font-normal leading-[100%] hover:text-[#128C7E] transition-colors"
                 >
                   {link.name}
                 </Link>
@@ -116,7 +106,7 @@ const Footer = () => {
               <li key={link.name}>
                 <Link
                   to={link.path}
-                  className="text-[16px] font-normal leading-[100%] hover:text-[#00A878] transition-colors"
+                  className="text-[16px] font-normal leading-[100%] hover:text-[#128C7E] transition-colors"
                 >
                   {link.name}
                 </Link>
@@ -133,17 +123,17 @@ const Footer = () => {
           <ul className="space-y-2">
             <li className="text-[16px] font-normal leading-[100%]">
               Address:{" "}
-              <span className="hover:text-[#00A878] transition-colors">
-                Kochi, Kerala, India
+              <span className="hover:text-[#128C7E] transition-colors">
+                Kannur, Kerala, India
               </span>
             </li>
             <li className="text-[16px] font-normal leading-[100%]">
               Phone / WhatsApp:{" "}
               <a
-                href="tel:+919876543210"
-                className="hover:text-[#00A878] transition-colors"
+                href="tel:+917994397006"
+                className="hover:text-[#128C7E] transition-colors"
               >
-                +91 98765 43210
+                +91 7994397006
               </a>
             </li>
           </ul>

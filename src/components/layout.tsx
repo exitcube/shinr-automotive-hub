@@ -4,12 +4,13 @@ import Footer from "./footer";
 
 interface LayoutProps {
   children: ReactNode;
+  showHeader?: boolean;
 }
 
-const Layout = ({ children }: LayoutProps) => {
+const Layout = ({ children, showHeader = true }: LayoutProps) => {
   return (
     <>
-      <Header />
+      {showHeader && <Header />}
       <main className="min-h-screen">{children}</main>
       <Footer />
     </>
