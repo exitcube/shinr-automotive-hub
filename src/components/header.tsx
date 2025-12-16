@@ -76,7 +76,7 @@ const Header = () => {
               <button
                 key={link.name}
                 onClick={() => handleScroll(link.id)}
-                className="text-gray-600 hover:text-green-600 font-medium transition cursor-pointer bg-transparent border-none"
+                className="text-gray-600 hover:text-[#128C7E] font-medium transition cursor-pointer bg-transparent border-none"
               >
                 {link.name}
               </button>

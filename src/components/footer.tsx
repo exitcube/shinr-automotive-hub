@@ -124,16 +124,16 @@ const Footer = () => {
             <li className="text-[16px] font-normal leading-[100%]">
               Address:{" "}
               <span className="hover:text-[#128C7E] transition-colors">
-                Kochi, Kerala, India
+                Kannur, Kerala, India
               </span>
             </li>
             <li className="text-[16px] font-normal leading-[100%]">
               Phone / WhatsApp:{" "}
               <a
-                href="tel:+918921850462"
+                href="tel:+917994397006"
                 className="hover:text-[#128C7E] transition-colors"
               >
-                +91 8921850462
+                +91 7994397006
               </a>
             </li>
           </ul>
